@@ -1,0 +1,43 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*.p12
+*.pfx
+secrets/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (si scripts utilitaires)
+node_modules/
+npm-debug.log*
+
+# Build / Output
+dist/
+out/
+*.log
+
+# Test outputs
+coverage/
+.nyc_output/
+
+# Pentest outputs (ne jamais commit)
+/tmp/
+*.txt.bak
+nuclei-results.txt
+nikto-results*.txt
+nmap-*.xml
+ffuf-*.json
